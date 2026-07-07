@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>📚 Data Warehousing for an Online Learning Platform</h1>
+<img src="architectures/Architecture-Diagram.png" alt="Architecture Diagram" width="900"/>
 
 <p>
 <b>Cloud data warehouse project for an online learning platform using Apache Airflow, PySpark, AWS S3, Snowflake, Snowpipe, SQL analytics, and data visualizations.</b>
@@ -38,14 +38,6 @@ The pipeline cleans raw CSV datasets using **PySpark**, orchestrates the workflo
 - Design fact and dimension tables
 - Analyze student progress, course completion, and instructor performance
 - Generate charts and visual reports
-
----
-
-## 🏗️ Architecture Diagram
-
-<p align="center">
-<img src="architectures/Architecture-Diagram.png" alt="Architecture Diagram" width="900"/>
-</p>
 
 ---
 
@@ -460,44 +452,6 @@ Update placeholders:
 <your-arn>
 s3://your-bucket-name/
 ```
-
----
-
-## ⚠️ Important Before GitHub Push
-
-Review and sanitize these files:
-
-```text
-python-scripts/data_pipeline.py
-python-scripts/data_processing.py
-sql-queries/learning-platform-data-ingestion&analysis.sql
-airflow-logs/process_data.log
-```
-
-Replace real values with placeholders:
-
-```text
-<S3_BUCKET_NAME>
-<IAM_ROLE_ARN>
-<AWS_REGION>
-<SNOWFLAKE_ACCOUNT>
-<SNOWFLAKE_USER>
-<SNOWFLAKE_PASSWORD>
-```
-
-Also consider renaming:
-
-```text
-planing-&-steps/
-```
-
-to:
-
-```text
-planning-and-steps/
-```
-
-for cleaner GitHub folder naming.
 
 ---
 
